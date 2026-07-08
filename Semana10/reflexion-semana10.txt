@@ -1,0 +1,9 @@
+Las metodologías ágiles permiten que los procesos de participación ciudadana se estructuren de
+forma realista, dividiendo problemas complejos en historias de usuario manejables y priorizando las
+necesidades más urgentes de la comunidad. Al integrar herramientas como n8n, se reduce drásticamente
+el trabajo administrativo repetitivo de los líderes vecinales, permitiéndoles enfocarse en buscar
+soluciones en lugar de solo gestionar papeles. Telegram actúa como el puente perfecto en esta arquitectura,
+democratizando la información al funcionar como un canal de notificación rápido y masivo. En conjunto,
+estos elementos no solo organizan el trabajo, sino que garantizan la transparencia y trazabilidad necesarias
+para construir confianza en cualquier iniciativa comunitaria, todo ello manteniendo un estricto control
+sobre la exposición de datos sensibles.

@@ -1,0 +1,9 @@
+Evento que activa el flujo:
+Se guarda un nuevo registro de "daño en la vía pública" en la base de datos.
+
+Mensaje que se enviaría a Telegram:
+"Alerta comunitaria: Se ha registrado un nuevo reporte de infraestructura en el sector Sur. Por favor,
+verificar el panel de control.".
+
+Información que no debería enviarse por seguridad:
+Nombres completos del denunciante, documentos de identidad, teléfonos y contraseñas.

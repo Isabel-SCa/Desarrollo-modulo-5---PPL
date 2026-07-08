@@ -1,0 +1,17 @@
+Prioridad alta:
+
+- Como ciudadano, quiero registrar una alerta sobre daños en la vía pública para dejar evidencia
+del problema ante el comité vecinal.
+
+- Como coordinador del comité, quiero recibir una notificación automática cuando se cree una nueva
+alerta para poder asignarle seguimiento inmediato.
+
+Prioridad media:
+
+- Como ciudadano, quiero consultar el estado de mis reportes enviados para saber si la alcaldía ya
+los está atendiendo.
+
+Prioridad baja:
+
+- Como miembro del equipo, quiero exportar un archivo con todas las alertas del mes para presentar
+un informe en las reuniones comunitarias.

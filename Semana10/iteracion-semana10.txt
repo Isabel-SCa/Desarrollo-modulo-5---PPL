@@ -1,0 +1,14 @@
+¿Qué 2 tareas del backlog harías primero?
+Respuesta: Las historias de usuario número 1 y número 2 (Registrar alerta y notificación
+automática al coordinador).
+
+¿Por qué son las más importantes?
+Respuesta: Porque constituyen el flujo de valor mínimo viable. Sin la capacidad de registrar no hay
+sistema, y sin la notificación, el reporte se pierde por falta de gestión.
+
+¿Qué significa para ti que una tarea esté "terminada"?
+Respuesta:
+Que una tarea este terminada significa que el desarrollo cumple con los siguientes criterios:
+- La funcionalidad paso todas las pruebas pertinentes.
+- Cumple exactamente con la necesidad descrita en la historia de usuario.
+- El código está limpio y guardado en Git mediante un commit.
