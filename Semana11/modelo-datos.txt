@@ -1,0 +1,16 @@
+Entidad: Causa
+Campos principales:
+- id (llave primaria)
+- fecha
+- titulo
+- descripcion
+Propósito: Guardar las causas comunitarias que serán visibles en la plataforma para que los ciudadanos
+se informen.
+
+Entidad: Apoyo
+Campos principales:
+- id (Llave primaria)
+- causa_id (llave foránea que enlaza un apoyo con una respectiva causa)
+- usuario
+- fecha
+Propósito: Registrar los apoyos que recibe cada causa para hacer seguimiento a la participación.

@@ -1,0 +1,5 @@
+La interfaz debe ser clara, sencilla y no debe mostrar información privada de los usuarios.
+Tendrá una sección superior con un formulario para crear una nueva causa comunitaria, el cual pedirá
+ingresar título, descripción y fecha. Debajo, contará con una vista o lista de causas disponibles para
+que los usuarios puedan leerlas. Cada causa mostrada en la lista tendrá un botón de apoyo y un contador
+numérico que muestre cuántas personas la han apoyado hasta el momento.

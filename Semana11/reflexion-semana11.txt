@@ -1,0 +1,7 @@
+Una plataforma tecnológica que promueve la participación ciudadana debe tener una base de datos
+para almacenar de forma estructurada y persistente las iniciativas y los apoyos, permitiendo consultar
+el historial organizadamente. La autenticación de usuarios es indispensable para garantizar que quienes
+interactúan con el sistema sean miembros identificados de la comunidad, lo que evita la manipulación de
+los votos o el vandalismo digital. Finalmente, la protección de la información y la restricción de rutas
+aseguran que los datos personales no caigan en manos equivocadas. Estos tres elementos en conjunto son los
+que generan confianza, garantizando que el sistema sea responsable, seguro y útil para los ciudadanos.
